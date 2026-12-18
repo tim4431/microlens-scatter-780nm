@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.h5
+raw/
+build/
+.venv/
+.ipynb_checkpoints/
+~$*
+.DS_Store
+
